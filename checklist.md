@@ -14,7 +14,7 @@ Done by: 9:00 AM
 <!-- HIATUS (AC out for the winter): - Turn on the AC in the third Sabbath School room and set it to 71°F. -->
 
 ## Headsets
-- Put on a headset.
+- Ensure the whole team puts on and tests their headsets and walkie talkies.
 
 ## Lobby / Outdoor Setup
 - Set up lobby signs if the greeters haven't already
