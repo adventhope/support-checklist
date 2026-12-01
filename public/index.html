@@ -134,7 +134,7 @@ dialog .secondary { background: transparent; color: var(--muted); }
 <main class="wrap" id="list" aria-live="polite"></main>
 
 <footer>
-  Checkmarks are shared with everyone on the team and clear every Sunday at midnight. List from the Support Team Guide, <span id="sourceDate"></span>.
+  Checkmarks are shared with everyone on the team and clear every Sunday at midnight.
 </footer>
 
 <dialog id="nameDialog">
@@ -279,7 +279,7 @@ dialog .secondary { background: transparent; color: var(--muted); }
     const res = await fetch(API + (withItems ? "?items=1" : ""), { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const data = await res.json();
-    if (data.items) { items = data.items; $("sourceDate").textContent = new Date(data.sourceDate + "T12:00:00Z").toLocaleDateString("en-US", { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" }); }
+    if (data.items) items = data.items;
     week = data.week;
     checks = data.checks || {};
   }
