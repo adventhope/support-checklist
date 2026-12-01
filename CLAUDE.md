@@ -33,7 +33,7 @@ This repo is public. Never add passwords, Zoom passcodes, meeting IDs, logins, d
 
 ## Where the list came from
 
-The Support Team Guide Google Doc ("Support Team Guide (Editable)", owned by Nick Zork) is the reference manual. This checklist started as a copy of its task lists on 2026-11-05 and is now maintained here. If someone says "update it from the Guide", read the doc, change only the task lists in `checklist.md`, and skip the logins section entirely.
+This checklist started as a copy of the task lists in the Support Team Guide Google Doc on 2026-11-05. It is no longer synced with the Doc: checklist.md is the only source for the list. Do not copy from or sync with the Doc. If someone asks to update it from the Guide, ask them which change they want and make it in checklist.md.
 
 ## Everything else (rarely needed)
 
