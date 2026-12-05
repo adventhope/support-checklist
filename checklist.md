@@ -39,6 +39,9 @@ Done by: 9:00 AM
 ## AV
 - Ensure that audio and video are working around the entryway and all spaces downstairs. Let audio and video leads know if you’re not getting a signal.
 
+## Balcony
+- Check the balcony to make sure that it is ready for the day's gatherings.
+
 # Main Hall A/V Setup (Full Detailed)
 Done by: 10:20 AM
 
