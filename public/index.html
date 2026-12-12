@@ -134,7 +134,7 @@ dialog .secondary { background: transparent; color: var(--muted); }
 <main class="wrap" id="list" aria-live="polite"></main>
 
 <footer>
-  Checkmarks are shared with everyone on the team and clear every Sunday at midnight.
+  Checkmarks are shared with everyone on the team and clear every Sunday at midnight. <span id="version"></span>
 </footer>
 
 <dialog id="nameDialog">
@@ -327,6 +327,8 @@ dialog .secondary { background: transparent; color: var(--muted); }
     } catch {
       setStatus("Couldn't load the checklist. Pull down to reload.", true);
     }
+    // The version number comes from package.json by way of /version.json, written at build time.
+    fetch("/version.json", { cache: "no-store" }).then((r) => r.json()).then((v) => { $("version").textContent = "Version " + v.version; }).catch(() => {});
     setInterval(poll, POLL_MS);
     document.addEventListener("visibilitychange", () => { if (!document.hidden) poll(); });
   }
