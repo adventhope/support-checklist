@@ -124,6 +124,7 @@ Done by: 10:20 AM
 Done by: 11:30 AM
 - Turn ON all building TV audio
 - Break down Adult Bible Study (TV, computer, Owl)
+- If we use the Immanuel Lutheran undercroft, reset the space at 11:20a (remove our food and supplies, put away chairs, cover the piano, etc.)
 
 # Post-Service Breakdown (After 11:30 AM)
 Done by: 2:00 PM
@@ -155,6 +156,3 @@ Done by: 2:00 PM
 - After the prayer meeting ends, shut down the production computer.
 - After the prayer meeting ends, turn off the power for the sound system (first amps; then board)
 - Lock doors after 1:30 PM
-
-## Immanuel Lutheran Undercroft
-- If we use the Immanuel Lutheran undercroft, reset the space (remove our food and supplies, put away chairs, cover the piano, etc.)
