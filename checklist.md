@@ -155,3 +155,6 @@ Done by: 2:00 PM
 - After the prayer meeting ends, shut down the production computer.
 - After the prayer meeting ends, turn off the power for the sound system (first amps; then board)
 - Lock doors after 1:30 PM
+
+## Immanuel Lutheran Undercroft
+- If we use the Immanuel Lutheran undercroft, reset the space (remove our food and supplies, put away chairs, cover the piano, etc.)
